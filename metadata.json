@@ -1,0 +1,6 @@
+{
+  "name": "WebTrace Forensics",
+  "description": "AI-assisted browser and web forensic investigation workbench for Chrome and Firefox artefact extraction, SHA-256 verification, URL analysis, Isolation Forest anomaly detection, timeline reconstruction, and PDF reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
